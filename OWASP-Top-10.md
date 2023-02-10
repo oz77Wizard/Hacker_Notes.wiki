@@ -10,6 +10,13 @@ Consists of insertion or injetion of either partial or complete SQL queries via 
     * Use of WAF
     * Strong Input Validation
 
+There are 3 common types:
+
+Inband -->
+
+Out of band -->
+
+Inferential or Blid -->
 
 
 ### 2. File Upload Vulnerabilities
