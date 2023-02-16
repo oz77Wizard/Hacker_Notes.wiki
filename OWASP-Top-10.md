@@ -12,7 +12,7 @@ Consists of insertion or injetion of either partial or complete SQL queries via 
 
 There are 3 common types:
 
-Inband -->
+Inband --> 
 
 Out of band -->
 
