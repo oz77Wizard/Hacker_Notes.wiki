@@ -1,7 +1,7 @@
 [Articulo de investigacion Final.pdf](https://github.com/oz77Wizard/Hacker_Notes/files/10885551/Articulo.de.investigacion.Final.pdf)
 
 
-Co-Autora de la investigación científica basada en el comportamiento de los grupos de Ciberdelincuentes Machete y Conti en Latinoamérica para optar por el grado de Especialidad en Ciberseguridad de la Universidad de Ciencia Y Tecnología (ULACIT).
+Trabajé como Co-Autora de la investigación científica basada en el comportamiento de los grupos de Ciberdelincuentes Machete y Conti en Latinoamérica para optar por el grado de Especialidad en Ciberseguridad de la Universidad de Ciencia Y Tecnología (ULACIT).
 
 En el siguiente resumen se pautan las bases de la investigación y una vista general de la misma. En el archivo adjunto se puede ver en detalle todo el articulo científico. 
 
