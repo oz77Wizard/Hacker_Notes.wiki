@@ -26,8 +26,11 @@ Burp Suite is an amazing tool that allows you to intercept web trafic. It has an
 ### Free content/training & Other resources
 
 ArcX - Foundation threat-intelligence analyst - https://arcx.io/courses/cyber-threat-intelligence-101 
+
 OWASP - https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html 
+
 AWS - https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials?dt=tile&tile=fdt
+
 ISC2 Certified in Cybersecurity - https://www.isc2.org/certified-in-cybersecurity?filter=featured&searchRoot=A82B5ABE5FF04271998AE8A4B5D7DEFD
 
 
