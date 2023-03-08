@@ -33,7 +33,7 @@ AWS - https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/
 
 ISC2 Certified in Cybersecurity - https://www.isc2.org/certified-in-cybersecurity?filter=featured&searchRoot=A82B5ABE5FF04271998AE8A4B5D7DEFD
 
-
+Exploit Data Base - https://www.exploit-db.com/exploit-database-statistics 
  
 
 
